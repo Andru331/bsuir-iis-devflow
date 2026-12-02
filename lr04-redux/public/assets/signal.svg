@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300">
+ <rect width="520" height="300" fill="#dce5fe"/>
+ <circle cx="439" cy="68" r="95" fill="none" stroke="#243e9e" opacity=".21"/>
+ <circle cx="439" cy="68" r="115" fill="none" stroke="#243e9e" opacity=".14"/>
+ <rect x="100" y="61" width="328" height="190" rx="15" fill="#243e9e" opacity=".17"/>
+ <rect x="98" y="52" width="324" height="190" rx="14" fill="#fff"/>
+ <path d="M98 89h324" stroke="#dce5fe" stroke-width="2"/>
+ <circle cx="116" cy="71" r="3" fill="#243e9e"/><circle cx="126" cy="71" r="3" fill="#243e9e" opacity=".5"/>
+ <text x="146" y="75" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#243e9e">SIGNAL</text>
+ <rect x="119" y="106" width="146" height="118" rx="8" fill="#243e9e"/><path d="M142 195l32-45 18 22 17-28 35 51z" fill="#dce5fe"/><rect x="280" y="106" width="121" height="56" rx="8" fill="#dce5fe"/><rect x="280" y="171" width="121" height="53" rx="8" fill="#dce5fe"/><path d="M300 131h77m-77 12h51m-51 49h66m-66 12h47" stroke="#243e9e" stroke-width="4" stroke-linecap="round"/>
+ </svg>

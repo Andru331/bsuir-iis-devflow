@@ -1,0 +1,21 @@
+{
+  "name": "lr06-next",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.0",
+    "react-redux": "^9.2.0",
+    "bootstrap": "^5.3.8",
+    "react-bootstrap": "^2.10.10",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "next": "^16.1.0"
+  },
+  "devDependencies": {}
+}

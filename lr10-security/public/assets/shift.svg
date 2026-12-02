@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300">
+ <rect width="520" height="300" fill="#f1e1f4"/>
+ <circle cx="439" cy="68" r="95" fill="none" stroke="#773b87" opacity=".21"/>
+ <circle cx="439" cy="68" r="115" fill="none" stroke="#773b87" opacity=".14"/>
+ <rect x="100" y="61" width="328" height="190" rx="15" fill="#773b87" opacity=".17"/>
+ <rect x="98" y="52" width="324" height="190" rx="14" fill="#fff"/>
+ <path d="M98 89h324" stroke="#f1e1f4" stroke-width="2"/>
+ <circle cx="116" cy="71" r="3" fill="#773b87"/><circle cx="126" cy="71" r="3" fill="#773b87" opacity=".5"/>
+ <text x="146" y="75" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#773b87">SHIFT</text>
+ <rect x="119" y="106" width="86" height="118" rx="8" fill="#f1e1f4"/><path d="M133 124h46" stroke="#773b87" stroke-width="4" stroke-linecap="round"/><rect x="130" y="139" width="64" height="17" rx="4" fill="white"/><rect x="130" y="162" width="64" height="17" rx="4" fill="white"/><rect x="130" y="185" width="64" height="17" rx="4" fill="white"/><rect x="217" y="106" width="86" height="118" rx="8" fill="#f1e1f4"/><path d="M231 124h46" stroke="#773b87" stroke-width="4" stroke-linecap="round"/><rect x="228" y="139" width="64" height="17" rx="4" fill="white"/><rect x="228" y="162" width="64" height="17" rx="4" fill="white"/><rect x="315" y="106" width="86" height="118" rx="8" fill="#f1e1f4"/><path d="M329 124h46" stroke="#773b87" stroke-width="4" stroke-linecap="round"/><rect x="326" y="139" width="64" height="17" rx="4" fill="white"/><rect x="326" y="162" width="64" height="17" rx="4" fill="white"/><rect x="326" y="185" width="64" height="17" rx="4" fill="white"/>
+ </svg>

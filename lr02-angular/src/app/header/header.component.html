@@ -1,0 +1,7 @@
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" routerLink="/">DEVFLOW</a>
+  <nav class="nav-links" aria-label="Основная навигация">
+    <a *ngFor="let link of links" [routerLink]="link.path" routerLinkActive="current"
+       [routerLinkActiveOptions]="{exact: true}" ariaCurrentWhenActive="page">{{ link.text }}</a>
+  </nav>
+</div></header>

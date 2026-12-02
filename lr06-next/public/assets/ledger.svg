@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300">
+ <rect width="520" height="300" fill="#ddf1e5"/>
+ <circle cx="439" cy="68" r="95" fill="none" stroke="#186749" opacity=".21"/>
+ <circle cx="439" cy="68" r="115" fill="none" stroke="#186749" opacity=".14"/>
+ <rect x="100" y="61" width="328" height="190" rx="15" fill="#186749" opacity=".17"/>
+ <rect x="98" y="52" width="324" height="190" rx="14" fill="#fff"/>
+ <path d="M98 89h324" stroke="#ddf1e5" stroke-width="2"/>
+ <circle cx="116" cy="71" r="3" fill="#186749"/><circle cx="126" cy="71" r="3" fill="#186749" opacity=".5"/>
+ <text x="146" y="75" font-family="system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#186749">LEDGER</text>
+ <rect x="119" y="106" width="282" height="118" rx="8" fill="#186749"/><path d="M139 204h242m-242-27h242m-242-27h242m-242-27h242" stroke="white" opacity=".22"/><path d="M153 204v-30h23v30m18 0v-47h23v47m18 0v-36h23v36m18 0v-61h23v61m18 0v-76h23v76m18 0v-55h23v55" fill="#ddf1e5"/>
+ </svg>

@@ -1,0 +1,9 @@
+<article class="project-card">
+  <img class="project-img" [src]="project.imageUrl" [alt]="project.alt" width="520" height="300">
+  <div class="project-body">
+    <span class="category">{{ project.category }}</span>
+    <h3 *ngIf="heading === 'h3'; else secondLevel">{{ project.title }}</h3>
+    <ng-template #secondLevel><h2>{{ project.title }}</h2></ng-template>
+    <p>{{ project.description }}</p>
+  </div>
+</article>

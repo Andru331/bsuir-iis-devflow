@@ -1,0 +1,20 @@
+{
+  "name": "bsuir-iis-labs",
+  "private": true,
+  "workspaces": [
+    "basis",
+    "lr02-angular",
+    "lr03-vue",
+    "lr04-redux",
+    "lr05-bootstrap",
+    "lr06-next",
+    "lr07-api",
+    "lr08-tests",
+    "lr09-a11y",
+    "lr10-security",
+    "lr11-dashboard"
+  ],
+  "engines": {
+    "node": ">=24.0.0 <25"
+  }
+}
