@@ -37,3 +37,12 @@ test('rejects invalid email, non-string content, overlong and empty cleaned fiel
     assert.ok((await response.json()).error);
   }
 });
+
+test('preserves readable text while removing nested formatting and attributes', async () => {
+  const message = '<p class="note">Цена <strong>5 &amp; 6</strong> BYN</p>';
+  const response = await submit({ name: 'Тест', email: 'demo@example.com', message });
+  assert.equal(response.status, 202);
+  const { receipt } = await response.json();
+  assert.equal(receipt.message, 'Цена 5 & 6 BYN');
+  console.log({ message, result: receipt.message, status: response.status });
+});
