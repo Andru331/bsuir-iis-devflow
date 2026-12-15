@@ -1,0 +1,6 @@
+.project-card { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; overflow: hidden; height: 100%; color: var(--ink); }
+.project-img { width: 100%; height: auto; aspect-ratio: 26 / 15; object-fit: cover; }
+.project-body { padding: 1rem 1.15rem; }
+.project-body h2, .project-body h3, .project-body h4 { font-size: 1.24rem; margin: .3rem 0; font-weight: 760; }
+.project-body p { color: var(--muted); margin: .35rem 0 0; }
+.category { color: var(--accent); font-size: .88rem; font-weight: 680; }

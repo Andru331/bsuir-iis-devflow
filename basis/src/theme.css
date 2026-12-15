@@ -45,19 +45,8 @@ h1, h2, h3 { line-height: 1.17; }
 .page-title, .section-head h2, .section-head h3 { margin: 0; font-size: clamp(1.8rem, 3.7vw, 2.65rem); letter-spacing: -.04em; font-weight: 780; }
 .section-head p { margin: .4rem 0 0; color: var(--muted); }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.project-card { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; overflow: hidden; height: 100%; color: var(--ink); }
-.project-img { width: 100%; height: auto; aspect-ratio: 26 / 15; object-fit: cover; }
-.project-body { padding: 1rem 1.15rem; }
-.project-body h2, .project-body h3, .project-body h4 { font-size: 1.24rem; margin: .3rem 0; font-weight: 760; }
-.project-body p { color: var(--muted); margin: .35rem 0 0; }
-.category { color: var(--accent); font-size: .88rem; font-weight: 680; }
 .page-section { padding-block: 2.6rem; }
 .page-section > p { max-width: 66ch; }
-.contact-panel { max-width: 38rem; background: #fff; border: 1px solid var(--line); padding: clamp(1rem, 4vw, 1.65rem); border-radius: 13px; }
-.field { display: grid; gap: .35rem; margin-bottom: 1rem; }
-.field label { font-weight: 650; }
-.field input:not([type="checkbox"]), .field textarea, .filter-input { width: 100%; padding: .62rem .75rem; border: 1px solid #6d857b; border-radius: 7px; color: var(--ink); background: #fff; }
-.field textarea { min-height: 6rem; resize: vertical; }
 .message-status { padding: .7rem .85rem; margin: .8rem 0 0; border-radius: 7px; background: #e6f4eb; color: #194733; }
 .message-status[data-status="error"] { background: #f9e8e7; color: #7d2420; }
 .message-status:empty { display: none; }

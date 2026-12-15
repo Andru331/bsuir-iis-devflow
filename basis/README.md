@@ -1,4 +1,4 @@
-# React/Vite · техническая основа СЭО № 19
+# React/Vite · задание СЭО № 19
 
 Из `projects/` под Node.js 24:
 

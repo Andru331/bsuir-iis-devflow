@@ -1,8 +1,9 @@
+import styles from './ProjectCard.module.css';
 export function ProjectCard({ title, description, imageUrl, category, alt, heading: Heading = 'h3' }) {
-  return <article className="project-card">
-    <img className="project-img" src={imageUrl} alt={alt} width="520" height="300" />
-    <div className="project-body">
-      <span className="category">{category}</span>
+  return <article className={styles['project-card']}>
+    <img className={styles['project-img']} src={imageUrl} alt={alt} width="520" height="300" />
+    <div className={styles['project-body']}>
+      <span className={styles['category']}>{category}</span>
       <Heading>{title}</Heading>
       <p>{description}</p>
     </div>

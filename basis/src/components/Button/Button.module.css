@@ -1,0 +1,3 @@
+.action { display: inline-block; width: fit-content; padding: .65rem 1rem; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 720; cursor: pointer; }
+.action:hover { background: #104333; color: #fff; }
+.action:disabled { opacity: .72; cursor: wait; }

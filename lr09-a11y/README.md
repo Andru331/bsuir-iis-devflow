@@ -13,7 +13,9 @@ npm run build -w lr09-a11y
 npm run start -w lr08-tests -- -p 4129
 npm run start -w lr09-a11y -- -p 4130
 # В отдельном терминале
-node lr09-a11y/audit/audit.mjs http://127.0.0.1:4129 http://127.0.0.1:4130 ../evidence/lr09-a11y.json
+node lr09-a11y/audit/audit.mjs http://127.0.0.1:4129 http://127.0.0.1:4130 .local-data/audit-results.json
 ```
 
 Используйте Chromium, установленный для Playwright. Скрипт проверяет `/`, `/projects` и `/contact` правилами axe-core, измеряет контраст времени SSR по вычисленным цветам и проходит контактный сценарий с клавиатуры. Сетевая отправка формы в аудите имитируется. Для ручной проверки откройте http://127.0.0.1:4130/, нажмите Tab для ссылки пропуска и Enter для перехода к содержимому. Проверьте About и Contact, подписи, обратный переход Shift+Tab и видимый фокус. Для обычной работы формы запустите API из `lr07-api/` с адресом `DEVFLOW_API_URL` из `.env.example`.
+
+В Chrome DevTools откройте Lighthouse, выберите Accessibility и сравните три маршрута обеих версий. При проверке Lighthouse 13.8.0 получены оценки 93 → 100 на главной, 100 → 100 на /projects и 94 → 100 на /contact.

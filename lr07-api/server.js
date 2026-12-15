@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import express from 'express';
 import mongoose from 'mongoose';
 import { errorMiddleware, HttpError } from './http.js';
@@ -20,7 +21,8 @@ app.use((_request, response) => response.status(404).json({ error: 'Маршру
 app.use(errorMiddleware);
 
 const port = Number(process.env.PORT ?? 4128);
-await mongoose.connect(process.env.MONGODB_URI ?? 'mongodb://127.0.0.1:27017/devflow_lab07', {
+if (!process.env.MONGODB_URI) throw new Error('Создайте lr07-api/.env по .env.example');
+await mongoose.connect(process.env.MONGODB_URI, {
   serverSelectionTimeoutMS: 3000,
 });
 app.listen(port, '127.0.0.1', () => console.log('DEVFLOW API http://127.0.0.1:' + port));

@@ -1,35 +1,36 @@
-# Интерфейсы информационных систем · БГУИР
+# ИИС · DEVFLOW и Task Tracker
 
-Дневная форма, вариант 1. Работы № 2–10 развивают учебное портфолио фриланс-разработчика DEVFLOW. Работа № 11 посвящена Task Tracker. Компоненты, структура страниц и идея DEVFLOW опираются на отчёт ЛР № 1. Оформление и три локальных SVG-превью демонстрационных проектов разработаны для этой подборки. Имена проектов и данные форм вымышлены.
+Дневная форма, вариант 1. В каждом каталоге сохранена самостоятельная версия приложения. Задание №19 посвящено React. В №20–31 развивается портфолио, в №32 реализован трекер задач.
 
-Требуются Node.js 24 и npm. Контрольные версии указаны в [журнале среды](../evidence/environment.txt). Запустите `npm ci` из этого каталога. Один `package-lock.json` фиксирует версии зависимостей всех npm workspaces. Для работ с MongoDB нужен локальный экземпляр MongoDB и выделенные базы с именами из `.env.example`. Систему управления базами можно запустить на 127.0.0.1 с каталогом данных для лабораторных.
+## Быстрый запуск
 
-### Локальная среда
+Выполняйте команды в корне этого репозитория (локально это каталог projects). Нужны Linux с Bash, setsid, Node.js 24.x и npm. Проверено на Node.js 24.22.1 и npm 11.19.1. В свежей копии без node_modules однократно выполните `npm ci`. Для браузерных тестов нужен Chromium подходящей ревизии Playwright. При отсутствии браузера выполните `./node_modules/.bin/playwright install chromium`.
 
-Если в NVM выбран другой Node.js, используйте `nvm install 24` при отсутствии этой версии, затем `nvm use 24`. Работы № 7 и № 10 используют отдельные базы DEVFLOW. Работа № 11 использует отдельную базу Task Tracker. Если `mongod` уже доступен в PATH, для выделенного экземпляра из каталога `projects/` можно выполнить:
+Запустите `./start-lab.sh` и введите локальный номер 2–11 либо 19. Можно сразу передать номер, например `./start-lab.sh 7`. Запускайте по одной работе. Ctrl+C завершает дочерние процессы. Скрипт проверяет зависимости, поднимает нужные API и при отсутствии production-сборки создаёт её. После правок исходников повторите build вручную.
 
-```bash
+Для №7–11 при показе подключается локальная MongoDB на 127.0.0.1:27017. Нужен уже запущенный учебный экземпляр либо mongod в PATH или .local-data/mongodb/bin. Данные и бинарные файлы в Git не входят. Для №8–9 автоматические проверки используют подмену HTTP-ответа и могут выполняться без базы. Скрипт рассчитан на порты и настройки из .env.example.
+
+## Ручной запуск
+
+Для №7–11 в отдельном терминале при свободном порте запустите MongoDB. При установленном системном сервере вместо локального пути используйте команду mongod.
+
+~~~bash
 mkdir -p .local-data/mongo
-mongod --dbpath "$PWD/.local-data/mongo" --bind_ip 127.0.0.1 --port 27017
-```
+.local-data/mongodb/bin/mongod --dbpath "$PWD/.local-data/mongo" --bind_ip 127.0.0.1 --port 27017
+~~~
 
-Команда выполняется в отдельном терминале. Если на порту 27017 уже запущена MongoDB, используйте её с выделенными именами баз или выберите свободный порт и укажите его в `MONGODB_URI`. На Linux Mint для контрольного прогона использован распакованный бинарный файл MongoDB 8.0.17 для Ubuntu 24.04 x86-64 с официальной [страницы загрузки MongoDB](https://www.mongodb.com/try/download/community).
+Для №7, 8 и 9 подготовьте конфигурацию API командой `test -e lr07-api/.env || cp lr07-api/.env.example lr07-api/.env`. В №7 dotenv загружает MONGODB_URI из этого файла. Режим разработки с nodemon запускается командой `npm run dev -w lr07-api`. Для живой отправки форм №8 и №9 оставьте API №7 запущенным в другом терминале. №10 запускает собственный API. Для №11 терминалы A и Б работают одновременно, сначала A. Подробные проверки указаны в README каждой папки.
 
-### Комплект работ
-
-Код технической основы СЭО № 19 находится в [basis](basis/README.md). Локальный Git-репозиторий расположен в каталоге `projects/`. Адрес удалённого репозитория заполняется после публикации.
-
-| Локальная работа и СЭО | Проект | Отчёт | Демонстрация |
-|---|---|---|---|
-| № 2 · СЭО № 20 | [Модули, компоненты и сервисы Angular](lr02-angular/README.md) | [DOCX](../LR02_SEO20_Study.docx) · [PDF](../LR02_SEO20_Study.pdf) | Открыть / и /projects, сравнить список из трёх проектов. |
-| № 3 · СЭО № 21 | [Компоненты и фильтрация во Vue](lr03-vue/README.md) | [DOCX](../LR03_SEO21_Study.docx) · [PDF](../LR03_SEO21_Study.pdf) | На /projects ввести lEdGeR и запрос без совпадений, затем очистить поле. |
-| № 4 · СЭО № 22 | [Управление состоянием в Redux Toolkit](lr04-redux/README.md) | [DOCX](../LR04_SEO22_Study.docx) · [PDF](../LR04_SEO22_Study.pdf) | На /contact проверить отправку с имитацией ошибки и повторить с выключенным переключателем. |
-| № 5 · СЭО № 23 | [Компоненты и адаптивная сетка React Bootstrap](lr05-bootstrap/README.md) | [DOCX](../LR05_SEO23_Study.docx) · [PDF](../LR05_SEO23_Study.pdf) | На /projects проверить 3/2/1 колонки, на /contact проверить отправку. |
-| № 6 · СЭО № 25 | [SSR и SSG в Next.js Pages Router](lr06-next/README.md) | [DOCX](../LR06_SEO25_Study.docx) · [PDF](../LR06_SEO25_Study.pdf) | Сравнить время в HTML двух ответов / и двух ответов /about после production-сборки. |
-| № 7 · СЭО № 28 | [REST API на Express и MongoDB](lr07-api/README.md) | [DOCX](../LR07_SEO28_Study.docx) · [PDF](../LR07_SEO28_Study.pdf) | Выполнить npm test -w lr07-api при запущенном сервере с тестовой БД. |
-| № 8 · СЭО № 29 | [Unit- и E2E-тестирование DEVFLOW](lr08-tests/README.md) | [DOCX](../LR08_SEO29_Study.docx) · [PDF](../LR08_SEO29_Study.pdf) | Запустить Jest и Playwright, открыть HTML-отчёт Playwright. |
-| № 9 · СЭО № 30 | [Аудит и исправление веб-доступности](lr09-a11y/README.md) | [DOCX](../LR09_SEO30_Study.docx) · [PDF](../LR09_SEO30_Study.pdf) | Сопоставить результаты axe-core и пройти Home → Contact клавиатурой. |
-| № 10 · СЭО № 31 | [Валидация, очистка и HTTP-заголовки](lr10-security/README.md) | [DOCX](../LR10_SEO31_Study.docx) · [PDF](../LR10_SEO31_Study.pdf) | Отправить текст с безвредными HTML-тегами и посмотреть ответ Express. |
-| № 11 · СЭО № 32 | [Task Tracker и интерактивная диаграмма](lr11-dashboard/README.md) | [DOCX](../LR11_SEO32_Study.docx) · [PDF](../LR11_SEO32_Study.pdf) | Загрузить демоданные и на /dashboard навести курсор на столбец. |
-
-Логи, JSON и снимки реальных прогонов находятся в [evidence/](../evidence/).
+| ЛР | СЭО | Проект | Запуск из корня репозитория | Страница |
+|---|---|---|---|---|
+| – | 19 | [React, JSX и useState](basis/README.md) | `npm run dev -w basis -- --port 4119` | [4119/contact](http://127.0.0.1:4119/contact) |
+| 2 | 20 | [Angular, сервисы и DI](lr02-angular/README.md) | `npm run dev -w lr02-angular -- --port 4120` | [4120/projects](http://127.0.0.1:4120/projects) |
+| 3 | 21 | [Vue, компоненты и фильтр](lr03-vue/README.md) | `npm run dev -w lr03-vue -- --port 4121` | [4121/projects](http://127.0.0.1:4121/projects) |
+| 4 | 22 | [Redux Toolkit](lr04-redux/README.md) | `npm run dev -w lr04-redux -- --port 4122` | [4122/contact](http://127.0.0.1:4122/contact) |
+| 5 | 23 | [React Bootstrap](lr05-bootstrap/README.md) | `npm run dev -w lr05-bootstrap -- --port 4123` | [4123/projects](http://127.0.0.1:4123/projects) |
+| 6 | 25 | [Next.js, SSR и SSG](lr06-next/README.md) | `npm run build -w lr06-next && npm run start -w lr06-next -- -p 4125` | [4125/](http://127.0.0.1:4125/) |
+| 7 | 28 | [REST API и MongoDB](lr07-api/README.md) | `npm run start -w lr07-api` | [4128/api/projects](http://127.0.0.1:4128/api/projects) |
+| 8 | 29 | [Jest и Playwright](lr08-tests/README.md) | `npm run build -w lr08-tests && npm run start -w lr08-tests -- -p 4129` | [4129/contact](http://127.0.0.1:4129/contact) |
+| 9 | 30 | [Веб-доступность](lr09-a11y/README.md) | `npm run build -w lr09-a11y && npm run start -w lr09-a11y -- -p 4130` | [4130/contact](http://127.0.0.1:4130/contact) |
+| 10 | 31 | [Очистка данных и CSP](lr10-security/README.md) | `npm run build -w lr10-security && npm run start -w lr10-security` | [4131/contact](http://127.0.0.1:4131/contact) |
+| 11 | 32 | [Task Tracker и Plotly](lr11-dashboard/README.md) | `A: npm run seed -w lr11-dashboard && npm run api -w lr11-dashboard`<br>`Б: npm run build -w lr11-dashboard && npm run start -w lr11-dashboard -- --port 4233` | [4233/dashboard](http://127.0.0.1:4233/dashboard) |

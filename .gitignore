@@ -11,3 +11,13 @@ coverage/
 *.log
 
 .local-data/
+.cache/
+.swc/
+*.pem
+*.key
+*.p12
+*.tgz
+*.zip
+.idea/
+.vscode/
+.DS_Store

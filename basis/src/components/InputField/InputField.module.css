@@ -1,0 +1,5 @@
+.contact-panel { max-width: 38rem; background: #fff; border: 1px solid var(--line); padding: clamp(1rem, 4vw, 1.65rem); border-radius: 13px; }
+.field { display: grid; gap: .35rem; margin-bottom: 1rem; }
+.field label { font-weight: 650; }
+.field input:not([type="checkbox"]), .field textarea { width: 100%; padding: .62rem .75rem; border: 1px solid #6d857b; border-radius: 7px; color: var(--ink); background: #fff; }
+.field textarea { min-height: 6rem; resize: vertical; }
